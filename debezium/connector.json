@@ -1,0 +1,19 @@
+{
+    "name": "crm-connector",
+    "config": {
+        "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+        "database.hostname": "crm-db",
+        "database.port": "5432",
+        "database.user": "crm_user",
+        "database.password": "crm_password",
+        "database.dbname": "crm_db",
+        "topic.prefix": "crm",
+        "table.include.list": "public.customers,public.orders",
+        "plugin.name": "pgoutput",
+        "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+        "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+        "value.converter.schemas.enable": "false",
+        "key.converter.schemas.enable": "false",
+        "snapshot.mode": "initial"
+    }
+}

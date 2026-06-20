@@ -1,0 +1,7 @@
+customer_id,user_id,username,email,prosthetic_id,prosthetic_type,region
+CUST-001,user1,user1,user1@example.com,PRO-001,Bionic Arm v3,Russia
+CUST-002,user2,user2,user2@example.com,PRO-002,Bionic Leg v2,Russia
+CUST-003,prothetic1,prothetic1,prothetic1@example.com,PRO-003,Bionic Arm v3 Pro,Russia
+CUST-004,prothetic2,prothetic2,prothetic2@example.com,PRO-004,Bionic Hand v1,Russia
+CUST-005,prothetic3,prothetic3,prothetic3@example.com,PRO-005,Bionic Arm v3,Kazakhstan
+CUST-006,john.doe,john.doe,john.doe@foreign.example.com,PRO-006,Bionic Arm v3,Kazakhstan
